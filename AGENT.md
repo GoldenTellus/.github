@@ -26,10 +26,11 @@ This file defines the public rules for AI Agents (Claude Code / Codex) managing 
 | `goldentellus-home` | Public | Main landing site (MkDocs), SNAO overview, developer/enterprise documentation |
 | `goldentellus-capabilities` | Public | Production-tested capabilities: skills, tools, knowledge packs, external roles |
 | `goldentellus-community` | Public | Community governance, contributors, events, partners |
+| `goldentellus-snao-school` | Public | Interactive SNAO course, runs as a Claude Code skill (12 lectures + examples) |
 
 Private repos are not listed here.
 
-**Deleted repos** (do not recreate or reference as targets): `goldentellus-cases`, `goldentellus-labs`, `goldentellus-demos`, `goldentellus-knowledge`, `goldentellus-playbooks`, `goldentellus-roadmap`, `goldentellus-toolkit`, `goldentellus-reports`, `goldentellus-enterprise`, `awesome-fde`, `goldentellus-poster-skill`, `goldentellus-site`.
+**Deleted repos** (do not recreate or reference as targets): `goldentellus-cases`, `goldentellus-labs`, `goldentellus-demos`, `goldentellus-knowledge`, `goldentellus-playbooks`, `goldentellus-roadmap`, `goldentellus-toolkit`, `goldentellus-reports`, `goldentellus-enterprise`, `awesome-fde`, `goldentellus-poster-skill`, `goldentellus-site`, `goldentellus-neuron`.
 
 **Rule**: When any documentation table conflicts with `gh repo list GoldenTellus`, GitHub's actual state is authoritative; update the documentation.
 
