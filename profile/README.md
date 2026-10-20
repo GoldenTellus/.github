@@ -7,6 +7,7 @@ We deploy **SNAO** (multi-tenant agent platform) for enterprises, extract reusab
 | Entry Point | Description |
 |---|---|
 | 🧩 [goldentellus-capabilities](https://github.com/GoldenTellus/goldentellus-capabilities) | Production-tested tools, skills, knowledge packs |
+| 🎓 [goldentellus-snao-school](https://github.com/GoldenTellus/goldentellus-snao-school) | Interactive SNAO course — run `/snao-guide` in Claude Code (12 lectures) |
 | 🏠 [goldentellus-home](https://goldentellus.github.io/goldentellus-home/) | SNAO overview + documentation |
 | 📜 [Contributing](https://github.com/GoldenTellus/.github/blob/main/CONTRIBUTING.md) | How to contribute capabilities |
 
