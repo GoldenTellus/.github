@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="SNAO — Space-Native Agent Organization：可替换、可审计的企业 Agent 基础设施" width="480" />
+<img src="assets/snao-banner.png" alt="SNAO — Space-Native Agent Organization：可替换、可审计的企业 Agent 基础设施" width="480" />
 
 <br /><br />
 
